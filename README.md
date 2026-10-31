@@ -7,8 +7,8 @@ This package extends the existing static CreativeShots website while preserving 
 - Portfolio hub with separate logo and product-advertisement/campaign galleries.
 - 10 logo samples and 21 advertising/campaign samples supplied by the owner, optimized as WebP.
 - Gallery filters, accessible image lightboxes, descriptive alt text and CollectionPage/ItemList structured data.
-- Cinematic motion layer for page reveals, navigation, hover interactions and responsive portfolio cards; respects reduced-motion preferences.
-- 21.5-second CreativeShots showreel embedded on the homepage, with a standalone MP4 in `assets/media/`.
+- Cinematic motion layer for navigation, hover interactions and responsive portfolio cards; page content remains visible if JavaScript or animation observers fail, and reduced-motion preferences are respected.
+- 21.5-second CreativeShots showreel embedded on the homepage, rebuilt at 30 fps with gentle camera movement and smooth cross-dissolves between scenes; original audio is retained.
 - SEO metadata: canonical URLs, index directives, Open Graph, Twitter cards, and structured data for Organization, ProfessionalService, WebSite, VideoObject, Article, BreadcrumbList and CollectionPage.
 - `robots.txt`, `sitemap.xml`, `llms.txt` and custom `404.html`.
 
@@ -27,3 +27,9 @@ Technical SEO helps crawlers discover and understand the site but cannot guarant
 - Confirm that `https://www.creativeshots.in/` is the preferred canonical host and redirects are configured consistently.
 - Verify Search Console and Bing Webmaster Tools.
 - Review contact details and social links.
+
+## Rapid Fix Update
+- Fixed a progressive-enhancement issue that could leave portfolio cards and sample images hidden when reveal JavaScript did not run.
+- Ensured homepage selected-work cards remain visible and added explicit image-layer stacking.
+- Corrected malformed heading markup on the logo gallery.
+- Rebuilt the showreel with consistent 30 fps output, subtle slow movement, smooth scene dissolves and the original audio.

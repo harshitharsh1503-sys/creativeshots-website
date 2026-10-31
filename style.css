@@ -111,7 +111,8 @@ body{overflow-x:hidden}
 .primary-btn,.nav-cta,.big-link{transition:transform .25s,box-shadow .35s,background .35s}
 .primary-btn:hover,.nav-cta:hover{box-shadow:0 12px 35px rgba(217,166,46,.18)}
 .ticker>div{will-change:transform}
-[data-cs-reveal]{opacity:0;transform:translateY(32px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+/* Fail-safe: page content remains visible even if motion scripts are blocked. */
+[data-cs-reveal]{opacity:1;transform:translateY(0);transition:transform .65s cubic-bezier(.2,.7,.2,1)}
 [data-cs-reveal].cs-visible{opacity:1;transform:translateY(0)}
 .intro-strip>div,.service-grid article,.project,.process-list>div{transition-delay:var(--reveal-delay,0ms)}
 @media(prefers-reduced-motion:reduce){
@@ -128,3 +129,13 @@ body{overflow-x:hidden}
 @media(max-width:700px){.showreel-frame{margin-top:26px;padding:5px}.showreel-caption{font-size:9px}}
 
 .article-hero,.article-body section,.insight-card{transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .8s}
+
+/* Portfolio cards: robust image layer and readable overlay */
+.work-grid .project{display:block;min-height:clamp(340px,38vw,520px);opacity:1;visibility:visible;isolation:isolate}
+.work-grid .project:before{z-index:0;inset:0;content:"";background-repeat:no-repeat;background-size:cover;background-position:center;opacity:1}
+.work-grid .project:after{z-index:0;pointer-events:none}
+.work-grid .project-overlay{z-index:2}
+.p1:before{background-image:url("assets/portfolio/images/creative-shots-gold-wordmark.webp")}
+.p2:before{background-image:url("assets/portfolio/images/golden-splash-luxury-perfume-ad.webp")}
+.p3:before{background-image:url("assets/portfolio/images/luxury-social-eau-de-parfum-infographic.webp")}
+.p4:before{background-image:url("assets/portfolio/images/creative-shots-mascot-logo.webp")}
