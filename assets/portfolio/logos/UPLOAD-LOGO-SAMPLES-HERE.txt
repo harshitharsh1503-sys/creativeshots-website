@@ -1,0 +1,1 @@
+Upload your real logo sample images here. Recommended: WebP or optimized JPG/PNG. Use descriptive filenames such as minimal-wordmark-logo.webp. Then update the gallery image paths in /portfolio/logos/index.html.

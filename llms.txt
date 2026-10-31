@@ -1,0 +1,24 @@
+# CreativeShots
+
+> CreativeShots is a creative and digital growth agency offering graphic design, logo and brand identity, product advertisement creatives, video editing, e-commerce management, SEO and social media content services.
+
+## Main pages
+- https://www.creativeshots.in/ — Agency homepage, services and CreativeShots showreel
+- https://www.creativeshots.in/portfolio/ — Selected design portfolio
+- https://www.creativeshots.in/portfolio/logos/ — Logo design samples and brand identity concepts
+- https://www.creativeshots.in/portfolio/product-advertisements/ — Product advertisement, e-commerce and campaign samples
+- https://www.creativeshots.in/insights/ — Educational articles and practical guides
+
+## Services
+- Graphic design and logo design
+- Product advertising and e-commerce visuals
+- Video editing and social media content
+- E-commerce management
+- SEO and practical digital growth support
+
+## Contact
+- Email: creativeshots.in@gmail.com
+- Website: https://www.creativeshots.in/
+- Instagram: https://www.instagram.com/creativeshots_in/
+
+Information on this site is provided by CreativeShots. Article content is educational and should be checked for context and currency before relying on it.

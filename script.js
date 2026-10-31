@@ -53,3 +53,34 @@ if (window.matchMedia("(pointer:fine)").matches) {
     card.addEventListener("mouseleave",()=>gsap.to(card,{rotationY:0,rotationX:0,duration:.35}));
   });
 }
+
+/* Premium interactions: sticky nav, pointer light, and gentle magnetic CTAs */
+(() => {
+  const nav=document.querySelector('.nav');
+  const hero=document.querySelector('.hero');
+  const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const onScroll=()=>{if(nav)nav.classList.toggle('is-scrolled',window.scrollY>36);};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(hero && window.matchMedia('(pointer:fine)').matches && !reduced){
+    hero.addEventListener('pointermove',event=>{
+      const rect=hero.getBoundingClientRect();
+      hero.style.setProperty('--pointer-x',`${((event.clientX-rect.left)/rect.width)*100}%`);
+      hero.style.setProperty('--pointer-y',`${((event.clientY-rect.top)/rect.height)*100}%`);
+    },{passive:true});
+  }
+  if(!reduced && window.gsap){
+    gsap.utils.toArray('.section-head h2,.automation h2,.about-grid h2,.contact h2').forEach(el=>{
+      gsap.from(el,{y:38,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 86%',once:true}});
+    });
+    gsap.utils.toArray('.project').forEach((el,i)=>{
+      gsap.from(el,{y:55,opacity:0,scale:.975,duration:.85,delay:i*.08,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%',once:true}});
+    });
+    document.querySelectorAll('.primary-btn,.nav-cta,.big-link').forEach(el=>{
+      el.addEventListener('pointermove',e=>{
+        const r=el.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;
+        gsap.to(el,{x:x*.08,y:y*.12,duration:.25,ease:'power2.out'});
+      });
+      el.addEventListener('pointerleave',()=>gsap.to(el,{x:0,y:0,duration:.5,ease:'elastic.out(1,.45)'}));
+    });
+  }
+})();

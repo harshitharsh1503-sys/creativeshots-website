@@ -1,0 +1,1 @@
+Upload your real product advertisement sample images here. Recommended: WebP or optimized JPG/PNG. Use descriptive filenames such as skincare-lifestyle-ad.webp. Then update the gallery image paths in /portfolio/product-advertisements/index.html.
