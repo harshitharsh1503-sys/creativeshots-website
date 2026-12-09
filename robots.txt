@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
 
-# AI/search crawlers: access to public pages is allowed by the general rule above.
-# Robots.txt is a crawl preference, not a ranking or indexing guarantee.
-
 Sitemap: https://www.creativeshots.in/sitemap.xml
