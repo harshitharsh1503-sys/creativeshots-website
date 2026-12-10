@@ -1,11 +1,79 @@
-<?xml version='1.0' encoding='utf-8'?>
-<ns0:urlset xmlns:ns0="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <ns0:url><ns0:loc>https://www.creativeshots.in/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/insights/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/insights/types-of-logos/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/insights/product-advertisement-styles/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/insights/product-images-ecommerce-sales/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/portfolio/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/portfolio/logos/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-  <ns0:url><ns0:loc>https://www.creativeshots.in/portfolio/product-advertisements/</ns0:loc><ns0:lastmod>2026-12-09</ns0:lastmod></ns0:url>
-</ns0:urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://www.creativeshots.in/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/insights/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/insights/types-of-logos/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/insights/product-advertisement-styles/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/insights/product-images-ecommerce-sales/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/portfolio/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/portfolio/logos/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/portfolio/product-advertisements/</loc>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/graphic-design/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/video-editing/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/ai-automation/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/ecommerce-solutions/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/digital-marketing/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.creativeshots.in/services/website-design/</loc>
+    <lastmod>2026-12-10</lastmod>
+  </url>
+
+</urlset>
