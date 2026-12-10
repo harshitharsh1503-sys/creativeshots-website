@@ -12,6 +12,13 @@
 
 ## Official website pages
 - https://www.creativeshots.in/ — Homepage, service overview and contact information.
+- https://www.creativeshots.in/services/ — Overview of all Creative Shots services.
+- https://www.creativeshots.in/services/graphic-design/ — Graphic design and branding services.
+- https://www.creativeshots.in/services/video-editing/ — Video editing services.
+- https://www.creativeshots.in/services/ai-automation/ — AI automation services.
+- https://www.creativeshots.in/services/ecommerce-solutions/ — E-commerce solutions.
+- https://www.creativeshots.in/services/digital-marketing/ — Digital marketing services.
+- https://www.creativeshots.in/services/website-design/ — Website design and setup.
 - https://www.creativeshots.in/portfolio/ — Selected creative work.
 - https://www.creativeshots.in/portfolio/logos/ — Logo and brand identity samples.
 - https://www.creativeshots.in/portfolio/product-advertisements/ — Product advertisement and campaign samples.
