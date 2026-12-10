@@ -1,0 +1,56 @@
+/* Creative Shots service-page styles. Uses the existing site-wide style.css. */
+.service-detail-page { background:#0a0a0a; color:#f5f2eb; }
+.service-breadcrumb { max-width:1320px; margin:0 auto; padding:112px 4.5% 22px; display:flex; flex-wrap:wrap; gap:10px; color:#a9a39a; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+.service-breadcrumb a { color:#d8b24a; text-decoration:none; }
+.service-hero { position:relative; overflow:hidden; padding:clamp(56px,9vw,130px) 8% clamp(64px,9vw,120px); border-bottom:1px solid rgba(215,174,64,.3); background:radial-gradient(circle at 78% 42%,rgba(188,133,20,.22),transparent 30%),linear-gradient(120deg,#0a0a0a,#11100d); }
+.service-hero:after { content:""; position:absolute; width:34vw; height:34vw; max-width:480px; max-height:480px; min-width:210px; min-height:210px; right:5%; top:12%; border:1px solid rgba(222,181,76,.18); border-radius:50%; box-shadow:0 0 90px rgba(198,145,27,.09),inset 0 0 70px rgba(198,145,27,.06); pointer-events:none; }
+.service-hero .eyebrow,.service-content-section .eyebrow,.service-related .eyebrow { color:#d7ad45; font-size:11px; letter-spacing:.18em; text-transform:uppercase; }
+.service-hero h1 { position:relative; z-index:1; max-width:1000px; margin:28px 0 24px; font-size:clamp(54px,10vw,140px); line-height:.88; letter-spacing:-.075em; font-weight:900; }
+.service-hero h1 em,.service-section-heading h2 em,.service-contact h2 em { color:#d6a72d; font-style:normal; }
+.service-lead { position:relative; z-index:1; max-width:680px; color:#c7c0b5; font-size:clamp(16px,1.8vw,21px); line-height:1.75; }
+.service-location { margin-top:36px; color:#b7a98b; font-size:10px; letter-spacing:.16em; }
+.service-location span { color:#d8aa31; padding:0 8px; }
+.service-hero-actions { display:flex; align-items:center; flex-wrap:wrap; gap:24px; margin-top:30px; position:relative; z-index:1; }
+.service-hero-actions .text-link { color:#e8dfca; text-decoration:none; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+.service-content-section { max-width:1320px; margin:0 auto; padding:clamp(65px,8vw,110px) 7%; display:grid; grid-template-columns:minmax(220px,.8fr) minmax(0,1.2fr); gap:7%; border-bottom:1px solid rgba(255,255,255,.1); }
+.service-section-heading h2 { margin:18px 0 0; font-size:clamp(34px,5vw,66px); line-height:.98; letter-spacing:-.06em; }
+.service-audience { align-self:center; color:#d1c9bb; font-size:clamp(18px,2vw,25px); line-height:1.65; max-width:650px; }
+.service-points { display:grid; gap:0; }
+.service-point { display:grid; grid-template-columns:48px 1fr; gap:16px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.12); }
+.service-point>span,.service-step>span { color:#d4a832; font-size:12px; letter-spacing:.1em; }
+.service-point h3,.service-step h3 { margin:0 0 8px; font-size:18px; }
+.service-point p,.service-step p { margin:0; color:#aaa398; line-height:1.7; font-size:14px; }
+.service-steps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px; }
+.service-step { padding:24px; border:1px solid rgba(215,174,64,.22); background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.01)); }
+.service-step h3 { margin-top:18px; font-size:21px; }
+.service-faq-list { border-top:1px solid rgba(255,255,255,.15); }
+.service-faq { border-bottom:1px solid rgba(255,255,255,.15); padding:20px 0; }
+.service-faq summary { cursor:pointer; color:#f4f0e7; font-weight:600; line-height:1.5; list-style:none; }
+.service-faq summary::-webkit-details-marker { display:none; }
+.service-faq summary:after { content:"+"; float:right; color:#d6a72d; font-size:20px; }
+.service-faq[open] summary:after { content:"−"; }
+.service-faq p { color:#b8b0a4; line-height:1.75; margin:14px 30px 0 0; font-size:14px; }
+.service-related { max-width:1320px; margin:0 auto; padding:55px 7%; }
+.service-related-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
+.service-related-links a { border:1px solid rgba(215,174,64,.35); color:#eee5d4; text-decoration:none; padding:13px 17px; font-size:12px; }
+.service-related-links a span { color:#d6a72d; margin-left:12px; }
+.service-contact { padding-top:80px; padding-bottom:80px; }
+.service-contact h2 { font-size:clamp(44px,8vw,100px); line-height:.92; letter-spacing:-.07em; }
+.service-hub-hero { padding-bottom:80px; }
+.service-hub-grid { max-width:1320px; margin:0 auto; padding:55px 7% 100px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.service-hub-card { min-height:235px; padding:30px; border:1px solid rgba(215,174,64,.24); background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.01)); text-decoration:none; color:#f5f2eb; display:flex; flex-direction:column; align-items:flex-start; }
+.service-hub-card>span { color:#d6a72d; font-size:10px; letter-spacing:.15em; }
+.service-hub-card h2 { margin:25px 0 10px; font-size:clamp(24px,3vw,38px); letter-spacing:-.04em; }
+.service-hub-card p { color:#b8b0a4; line-height:1.65; max-width:440px; }
+.service-hub-card b { margin-top:auto; padding-top:22px; color:#d6a72d; font-size:10px; letter-spacing:.13em; }
+.service-hub-card:hover { border-color:#d6a72d; transform:translateY(-2px); transition:.2s ease; }
+@media(max-width:760px) {
+ .service-breadcrumb { padding:95px 6% 18px; font-size:9px; }
+ .service-hero { padding:55px 6% 70px; }
+ .service-hero:after { right:-20%; top:24%; opacity:.55; }
+ .service-content-section { grid-template-columns:1fr; gap:26px; padding:60px 6%; }
+ .service-steps,.service-hub-grid { grid-template-columns:1fr; }
+ .service-hub-grid { padding:38px 6% 70px; }
+ .service-hub-card { min-height:200px; }
+ .service-related { padding:45px 6%; }
+}
