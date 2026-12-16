@@ -84,8 +84,8 @@ body{background-image:radial-gradient(ellipse at 78% 8%,rgba(217,166,46,.055),tr
   background-image: url("assets/portfolio/images/luxury-social-eau-de-parfum-infographic.webp");
 }
 
-.p4:before {
-  background-image: url("assets/portfolio/images/harsha-design.webp");
+.p3:before {
+  background-image: url("assets/portfolio/images/1.webp");
 }
 .project-overlay b{display:inline-block;margin-top:16px;color:#e3b43d;font-size:10px;letter-spacing:.12em}
 .work-more{display:flex;justify-content:flex-end;margin-top:24px}
@@ -158,6 +158,6 @@ body{overflow-x:hidden}
   background-image: url("assets/portfolio/images/luxury-social-eau-de-parfum-infographic.webp");
 }
 
-.p4:before {
-  background-image: url("assets/portfolio/images/harsha-design.webp");
+.p3:before {
+  background-image: url("assets/portfolio/images/1.webp");
 }
