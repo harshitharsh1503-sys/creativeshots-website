@@ -77,15 +77,15 @@ body{background-image:radial-gradient(ellipse at 78% 8%,rgba(217,166,46,.055),tr
 }
 
 .p2:before {
-  background-image: url("assets/portfolio/images/golden-splash-luxury-perfume-ad.webp");
+  background-image: url("assets/portfolio/images/customize-your-design-4.webp");
 }
 
 .p3:before {
-  background-image: url("assets/portfolio/images/social-perfume-luxury-sale-ad.webp");
+  background-image: url("assets/portfolio/images/luxury-social-eau-de-parfum-infographic.webp");
 }
 
 .p4:before {
-  background-image: url("assets/portfolio/images/luxury-social-eau-de-parfum-infographic.webp");
+  background-image: url("assets/portfolio/images/harsha-design.webp");
 }
 .project-overlay b{display:inline-block;margin-top:16px;color:#e3b43d;font-size:10px;letter-spacing:.12em}
 .work-more{display:flex;justify-content:flex-end;margin-top:24px}
